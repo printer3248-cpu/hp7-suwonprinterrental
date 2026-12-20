@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://suwonprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:74390e6312cc6066b74189103dc58ab0ca92bf608f53977164b8cf16a9913c75:ubzIveTGtsxhBV8rQHuYmA==
