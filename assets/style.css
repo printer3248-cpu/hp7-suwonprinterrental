@@ -226,3 +226,11 @@ tbody td:last-child{white-space:nowrap;font-weight:800;color:var(--brand)}
 .std-block .section-head{margin-bottom:18px}
 .std-block .section-head h2{font-size:clamp(20px,2.3vw,26px)}
 .std-block .table-note{margin-top:12px}
+
+/* 실제 설치후기 링크 */
+.review-block{margin-top:34px}
+.review-title{font-size:18px;margin-bottom:14px}
+.case-real{border-left:4px solid var(--brand)}
+.case-real h3 a{color:var(--brand);text-decoration:none}
+.case-real h3 a:hover{text-decoration:underline}
+.case-real p a{color:var(--brand);font-weight:700;text-decoration:none}
